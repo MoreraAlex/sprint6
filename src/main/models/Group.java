@@ -1,7 +1,5 @@
 package main.models;
 
-import com.sun.tools.attach.AgentInitializationException;
-
 public class Group {
     private String title;
     private Age age;
