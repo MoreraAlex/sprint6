@@ -1,12 +1,12 @@
-package test;
+package test.java.timetable;
 
-import main.models.Age;
-import main.models.Coach;
-import main.models.DayOfWeek;
-import main.models.Group;
-import main.models.TimeOfDay;
-import main.models.TrainingSession;
-import main.timetable.Timetable;
+import main.java.models.Age;
+import main.java.models.Coach;
+import main.java.models.DayOfWeek;
+import main.java.models.Group;
+import main.java.models.TimeOfDay;
+import main.java.models.TrainingSession;
+import main.java.timetable.Timetable;
 import org.junit.Test;
 
 import java.util.List;
@@ -14,7 +14,7 @@ import java.util.List;
 
 import static org.junit.Assert.assertEquals;
 
-public class TimetableTests {
+public class TimetableTest {
 
     @Test
     public void testGetTrainingSessionsForDaySingleSession() {

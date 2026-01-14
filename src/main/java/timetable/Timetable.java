@@ -1,9 +1,9 @@
-package main.timetable;
+package main.java.timetable;
 
-import main.models.Coach;
-import main.models.DayOfWeek;
-import main.models.TimeOfDay;
-import main.models.TrainingSession;
+import main.java.models.Coach;
+import main.java.models.DayOfWeek;
+import main.java.models.TimeOfDay;
+import main.java.models.TrainingSession;
 
 import java.util.*;
 

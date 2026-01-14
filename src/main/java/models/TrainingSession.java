@@ -1,4 +1,4 @@
-package main.models;
+package main.java.models;
 
 public class TrainingSession {
     private Group group;
